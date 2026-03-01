@@ -1,0 +1,15 @@
+meta {
+  name: Delete Subcategory
+  type: http
+  seq: 11
+}
+
+delete {
+  url: http://localhost:8080/category/4
+  body: none
+  auth: bearer
+}
+
+auth:bearer {
+  token: {{bearer_token}}
+}

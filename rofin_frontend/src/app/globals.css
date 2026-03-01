@@ -1,0 +1,47 @@
+@import "tailwindcss";
+
+/* Animação: surgir da esquerda */
+@keyframes slideInLeft {
+  from {
+    opacity: 0;
+    transform: translateX(-40px);
+  }
+  to {
+    opacity: 1;
+    transform: translateX(0);
+  }
+}
+
+.slide-in-left {
+  opacity: 0;
+  animation: slideInLeft 0.5s ease-out forwards;
+}
+
+/* Animação: surgir da direita */
+@keyframes slideInRight {
+  from {
+    opacity: 0;
+    transform: translateX(40px);
+  }
+  to {
+    opacity: 1;
+    transform: translateX(0);
+  }
+}
+
+.slide-in-right {
+  opacity: 0;
+  animation: slideInRight 0.5s ease-out forwards;
+}
+
+.slide-delay-1 {
+  animation-delay: 1s;
+}
+
+.slide-delay-2 {
+  animation-delay: 1.5s;
+}
+
+.slide-delay-3 {
+  animation-delay: 2s;
+}

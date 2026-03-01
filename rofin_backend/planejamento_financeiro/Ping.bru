@@ -1,0 +1,15 @@
+meta {
+  name: Ping
+  type: http
+  seq: 13
+}
+
+get {
+  url: http://localhost:8080/public/test-expired
+  body: none
+  auth: inherit
+}
+
+settings {
+  encodeUrl: true
+}

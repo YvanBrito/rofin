@@ -1,0 +1,26 @@
+meta {
+  name: Post Category
+  type: http
+  seq: 7
+}
+
+post {
+  url: http://localhost:8080/category
+  body: json
+  auth: bearer
+}
+
+auth:bearer {
+  token: {{bearer_token}}
+}
+
+body:json {
+  {
+    "name": "Transporte",
+    "type": "DESPESA"
+  }
+}
+
+settings {
+  encodeUrl: true
+}

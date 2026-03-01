@@ -1,0 +1,25 @@
+meta {
+  name: CategoryPieChart
+  type: http
+  seq: 12
+}
+
+get {
+  url: http://localhost:8080/dashboard/category-pie-chart?tipo=DESPESA&dataInicio=2025-9-01T00:00&dataFim=2025-9-20T23:59
+  body: none
+  auth: bearer
+}
+
+params:query {
+  tipo: DESPESA
+  dataInicio: 2025-9-01T00:00
+  dataFim: 2025-9-20T23:59
+}
+
+auth:bearer {
+  token: {{bearer_token}}
+}
+
+settings {
+  encodeUrl: true
+}

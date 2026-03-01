@@ -1,0 +1,27 @@
+meta {
+  name: New Budget
+  type: http
+  seq: 4
+}
+
+post {
+  url: http://localhost:8080/budget
+  body: json
+  auth: bearer
+}
+
+auth:bearer {
+  token: {{bearer_token}}
+}
+
+body:json {
+  {
+    "value": 300,
+    "type": "DESPESA",
+    "date": "2025-09-06T04:03:11.029Z",
+    "category_id": 17,
+    "subcategory_id": 49,
+    "paymentMode_id": 1,
+    "comment": "Churrasco de domingo"
+  }
+}
